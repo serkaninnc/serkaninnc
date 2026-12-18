@@ -138,14 +138,23 @@ for (const [mode,p] of Object.entries(themes)) {
   }));
   hero+=txt(ox,299,cfg.role,35)+sq(ox,338,13,red)+txt(ox+28,352,cfg.location,24,p.dim)+txt(1230,352,cfg.website.split('/')[2],24,p.dim,'end');
   await card('header',1280,420,hero,`${cfg.fullName} · ${cfg.role} · ${cfg.location} · ${cfg.website.split('/')[2]}`,cfg.website);
-  let log=heading('hakkımda','git log --graph');
-  log+=group(box(55,109,4,(cfg.about.length-1)*56,red,2),70,'draw');
-  cfg.about.forEach(([text,date],i)=>{
-    const y=119+i*56;
-    log+=group(sq(48,y-17,18,red,4)+(i?'':sq(52,y-13,10,p.bg,2))+txt(89,y,hash(text),21,p.dim)+
-      (i?'':txt(206,y,'(HEAD → main)',22,red))+txt(i?206:399,y,text,22.5)+txt(1240,y,date,21,p.dim,'end'),i*280+80);
-  });
-  await card('about',1280,109+cfg.about.length*56,log,cfg.about.map(a=>a[0]).join(' '));
+  const firstYear=cfg.about[0].date;
+  let y=114, lastMark=0;
+  const timeline=cfg.about.map(({date,title,lines},i)=>{
+    const active=i===cfg.about.length-1;
+    lastMark=y-9;
+    const marker=sq(38,y-18,18,red,4)+(active?sq(42,y-14,10,p.bg,2):'');
+    const row=marker+txt(83,y,date,24,red)+txt(272,y,title,26)+
+      (active?txt(1238,y,'Devam ediyor',21,red,'end'):'')+
+      lines.map((line,j)=>txt(272,y+35+j*30,line,22,p.dim)).join('');
+    y+=96+(lines.length-1)*30;
+    return group(row,80+i*260);
+  }).join('');
+  const log=heading('hakkımda',firstYear+'’dan bugüne')+
+    group(box(45,105,4,lastMark-105,red,2),60,'draw')+timeline;
+  const description=cfg.about.map(({date,title,lines})=>
+    date+' — '+title+'. '+lines.join(' ')).join(' ');
+  await card('about',1280,y-18,log,description);
   const tiles=cfg.stack.map(([name,key,color],i)=>{
     const x=36+i%8*152, y=85+Math.floor(i/8)*152;
     const fill=color==='mono'?p.ink:(!dark&&['React','Python','Javascript'].includes(key))?({React:'#117D9E',Python:'#326F9D',Javascript:'#DCA700'})[key]:color;
@@ -230,7 +239,8 @@ function linked(c,inner) {
 const percent=c=>c.w===1280?100:c.w===630?49:23;
 function row(c) {
   const file=`profile/cards/${c.id}`;
-  return linked(c,`<picture><source media="(prefers-color-scheme: dark)" srcset="${file}-dark.svg"><img src="${file}-light.svg" width="${percent(c)}%" alt="${esc(c.alt)}"></picture>`);
+  const version=c.id==='about'?'?v='+hash(JSON.stringify(cfg.about)):'';
+  return linked(c,`<picture><source media="(prefers-color-scheme: dark)" srcset="${file}-dark.svg${version}"><img src="${file}-light.svg${version}" width="${percent(c)}%" alt="${esc(c.alt)}"></picture>`);
 }
 const rows=[];
 for(const item of board){

@@ -8,10 +8,40 @@
   "crop": { "left": 150, "top": 37, "width": 276, "height": 276 },
   "silhouette": [[175,313],[176,272],[170,255],[190,229],[208,207],[244,186],[249,161],[243,151],[247,129],[266,108],[277,105],[281,88],[264,94],[271,76],[288,64],[308,63],[327,71],[335,100],[343,150],[359,177],[374,187],[351,189],[390,206],[413,249],[425,302],[426,313]],
   "about": [
-    ["Triad Team ile 100 şehir için rota aradık.", "Ara 2026"],
-    ["KMÜ’de Veri Bilimi ve Analitiği okumaya başladım.", "2025"],
-    ["Web uygulamaları ve API’ler geliştirdim.", "2023–24"],
-    ["İlk kodumu yazdım.", "2019"]
+    {
+      "date": "2019",
+      "title": "Başlangıç",
+      "lines": ["Yazılımla tanışma ve ilk projeler."]
+    },
+    {
+      "date": "2020–2022",
+      "title": "Gelişim",
+      "lines": [
+        "Web teknolojileri, backend ve veritabanı alanlarında",
+        "farklı geliştirme süreçlerinde deneyim kazandım."
+      ]
+    },
+    {
+      "date": "2023–2024",
+      "title": "Üretim dönemi",
+      "lines": ["Web uygulamaları, API sistemleri ve dijital çözümler geliştirdim."]
+    },
+    {
+      "date": "2024–2025",
+      "title": "Ara dönem",
+      "lines": [
+        "Aktif yazılım geliştirmeye ara verdim ve farklı alanlarda",
+        "deneyim edindim."
+      ]
+    },
+    {
+      "date": "2025–Bugün",
+      "title": "Veri Bilimi ve Analitiği",
+      "lines": [
+        "Üniversitede veri bilimi eğitimi alıyorum.",
+        "Veri odaklı çalışmaya ve yeni teknolojilere yöneliyorum."
+      ]
+    }
   ],
   "stack": [
     ["JavaScript", "Javascript", "#F7DF1E"], ["React", "React", "#61DAFB"],

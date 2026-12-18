@@ -5,7 +5,23 @@ import { SaxesParser } from 'saxes';
 const read=p=>fs.readFileSync(p,'utf8');
 const md=read('README.md');
 const cfg=JSON.parse(read('profile/config.json'));
-const files=[...md.matchAll(/(?:srcset|src)="(profile\/cards\/[^"]+\.svg)"/g)].map(m=>m[1]);
+const files=[...md.matchAll(/(?:srcset|src)="(profile\/cards\/[^"]+\.svg)(?:\?v=[a-f0-9]+)?"/g)].map(m=>m[1]);
+test('Both visible timelines match the dates, headings and text in config',()=>{
+  for (const theme of ['dark','light']) {
+    const svg=read('profile/cards/about-'+theme+'.svg');
+    const visible=[...svg.matchAll(/<text [^>]*>([^<]*)<\/text>/g)].map(m=>m[1]);
+    let pos=-1;
+    for(const {date,title,lines} of cfg.about) {
+      assert.ok(md.includes(date+' — '+title));
+      for (const text of [date,title,...lines]) {
+        const index=visible.indexOf(text,pos+1);
+        assert.ok(index>pos,theme+' missing '+text);
+        pos=index;
+      }
+      assert.ok(lines.every(line=>line.length<=72),'Timeline text too long');
+    }
+  }
+});
 test('README has matching theme pairs, alt text and links',()=>{
   assert.equal(new Set(files).size,2*(8+cfg.projects.length+cfg.links.length));
   assert.equal((md.match(/alt="[^"]+"/g)||[]).length,files.length/2);

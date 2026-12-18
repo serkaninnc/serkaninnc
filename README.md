@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="2025–Bugün — KMÜ’de Veri Bilimi ve Analitiği okuyorum. 2024–2025 — Yazılıma ara verip farklı alanlarda deneyim kazandım. 2023–2024 — Web uygulamaları, API’ler ve dijital çözümler geliştirdim. 2020–2022 — Web, backend ve veritabanı alanlarında deneyim kazandım. 2019 — Yazılımla tanıştım ve ilk projelerimi geliştirdim."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg?v=18f5fa5"><img src="profile/cards/about-light.svg?v=18f5fa5" width="100%" alt="2019 — Başlangıç. Yazılımla tanışma ve ilk projeler. 2020–2022 — Gelişim. Web teknolojileri, backend ve veritabanı alanlarında farklı geliştirme süreçlerinde deneyim kazandım. 2023–2024 — Üretim dönemi. Web uygulamaları, API sistemleri ve dijital çözümler geliştirdim. 2024–2025 — Ara dönem. Aktif yazılım geliştirmeye ara verdim ve farklı alanlarda deneyim edindim. 2025–Bugün — Veri Bilimi ve Analitiği. Üniversitede veri bilimi eğitimi alıyorum. Veri odaklı çalışmaya ve yeni teknolojilere yöneliyorum."></picture>
 </p>
 
 <p align="center">
