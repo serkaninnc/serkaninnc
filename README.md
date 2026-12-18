@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="Triad Team ile 100 şehir için rota aradık. KMÜ’de Veri Bilimi ve Analitiği okumaya başladım. Web uygulamaları ve API’ler geliştirdim. İlk kodumu yazdım."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="2025–Bugün — KMÜ’de Veri Bilimi ve Analitiği okuyorum. 2024–2025 — Yazılıma ara verip farklı alanlarda deneyim kazandım. 2023–2024 — Web uygulamaları, API’ler ve dijital çözümler geliştirdim. 2020–2022 — Web, backend ve veritabanı alanlarında deneyim kazandım. 2019 — Yazılımla tanıştım ve ilk projelerimi geliştirdim."></picture>
 </p>
 
 <p align="center">
