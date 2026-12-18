@@ -1,0 +1,44 @@
+{
+  "username": "serkaninnc",
+  "name": "SERKAN",
+  "fullName": "Serkan İnanç",
+  "role": "Full Stack Web Developer",
+  "location": "Türkiye",
+  "website": "https://serkaninanc.com.tr/",
+  "crop": { "left": 150, "top": 37, "width": 276, "height": 276 },
+  "silhouette": [[175,313],[176,272],[170,255],[190,229],[208,207],[244,186],[249,161],[243,151],[247,129],[266,108],[277,105],[281,88],[264,94],[271,76],[288,64],[308,63],[327,71],[335,100],[343,150],[359,177],[374,187],[351,189],[390,206],[413,249],[425,302],[426,313]],
+  "about": [
+    ["Triad Team ile 100 şehir için rota aradık.", "Ara 2026"],
+    ["KMÜ’de Veri Bilimi ve Analitiği okumaya başladım.", "2025"],
+    ["Web uygulamaları ve API’ler geliştirdim.", "2023–24"],
+    ["İlk kodumu yazdım.", "2019"]
+  ],
+  "stack": [
+    ["JavaScript", "Javascript", "#F7DF1E"], ["React", "React", "#61DAFB"],
+    ["Next.js", "Nextdotjs", "mono"], ["Node.js", "Nodedotjs", "#62B74D"],
+    ["PHP", "Php", "#929BCE"], ["ASP.NET", "Dotnet", "#9975F7"],
+    ["MySQL", "Mysql", "#48A0C8"], ["Python", "Python", "#FFD343"]
+  ],
+  "projects": [
+    {
+      "title": "Triad Team / kroA100",
+      "url": "https://github.com/serkaninnc/TriadTeam_DegiskenKomsulukAramasi",
+      "description": "100 şehirlik bir turda değişken komşuluk aramasıyla genetik algoritmayı karşılaştırdık.",
+      "language": "Python",
+      "tags": ["VNS", "2-opt", "TSP"]
+    },
+    {
+      "title": "serkaninnc / README",
+      "url": "https://github.com/serkaninnc/serkaninnc",
+      "description": "GitHub katkılarımı her gün güncellenen animasyonlu SVG kartlarında gösteriyorum.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "SVG", "Actions"]
+    }
+  ],
+  "links": [
+    ["Instagram","Instagram","https://www.instagram.com/serkaninnc"],
+    ["GitHub","Github","https://github.com/serkaninnc"],
+    ["LinkedIn","Linkedin","https://www.linkedin.com/in/serkan-inan%C3%A7-4213a7292/"],
+    ["E-posta","Mail","mailto:info@serkaninanc.com.tr"]
+  ]
+}
