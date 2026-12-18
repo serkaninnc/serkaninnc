@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commit 9, PR 0, Issue 0, Yıldız 0, Depo 2. Commit, PR ve issue sayıları son 12 aya aittir."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Commit 11, PR 0, Issue 0, Yıldız 0, Depo 2. Commit, PR ve issue sayıları son 12 aya aittir."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Herkese açık özgün depolarda kod boyutuna göre diller. HTML %95, Python %3, JavaScript %2"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="11 katkı. Güncel seri 3 gün. En uzun seri 3 gün (16 Ara – 18 Ara)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="13 katkı. Güncel seri 3 gün. En uzun seri 3 gün (16 Ara – 18 Ara)."></picture>
 </p>
 
 <p align="center">
